@@ -1,0 +1,13 @@
+# Virtual environment & caches
+langgraph_env3/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secrets & environment variables
+.env
+
+# Generated travel plans & OS files
+travel_plans/
+.DS_Store
+Thumbs.db
